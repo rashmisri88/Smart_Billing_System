@@ -1,0 +1,169 @@
+.page {
+  padding: 40px;
+  color: white;
+}
+
+/* Headings */
+h1 {
+  color: #38ef7d;
+  margin-bottom: 30px;
+}
+
+/* KPI Cards */
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1 1 200px;
+  padding: 25px;
+  border-radius: 16px;
+  font-size: 26px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.card span {
+  display: block;
+  font-size: 15px;
+  margin-top: 8px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.blue { background: linear-gradient(135deg,#00c6ff,#0072ff); }
+.green { background: linear-gradient(135deg,#11998e,#38ef7d); }
+.purple { background: linear-gradient(135deg,#8e2de2,#4a00e0); }
+.orange { background: linear-gradient(135deg,#f7971e,#ffd200); }
+
+/* Sections */
+.section {
+  margin-top: 40px;
+  background: rgba(255,255,255,0.06);
+  padding: 20px;
+  border-radius: 16px;
+}
+
+.section h2 {
+  color: #38ef7d;
+  margin-bottom: 15px;
+}
+
+/* Snapshot */
+.snapshot {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  font-size: 16px;
+}
+
+/* Pending Payments */
+.pending-grid {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.pending-card {
+  background: rgba(255, 65, 108, 0.25);
+  padding: 15px 20px;
+  border-radius: 12px;
+  min-width: 160px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Payment Status */
+.payment-status {
+  display: flex;
+  gap: 30px;
+}
+
+.status {
+  padding: 20px;
+  border-radius: 16px;
+  text-align: center;
+  width: 140px;
+}
+
+.status b {
+  font-size: 28px;
+  display: block;
+}
+
+.status span {
+  font-size: 14px;
+}
+
+.status.paid {
+  background: rgba(56,239,125,0.25);
+}
+
+.status.pending {
+  background: rgba(255,65,108,0.25);
+}
+
+/* Top Customers */
+.top-customers {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.customer-card {
+  background: rgba(255,255,255,0.08);
+  padding: 15px;
+  border-radius: 14px;
+  width: 200px;
+}
+
+.customer-name {
+  font-weight: bold;
+}
+
+.customer-amount {
+  color: #38ef7d;
+  margin: 5px 0;
+}
+
+.progress-bar {
+  background: rgba(255,255,255,0.2);
+  height: 6px;
+  border-radius: 10px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #00c6ff, #38ef7d);
+}
+
+/* Insights */
+.insight p {
+  margin: 8px 0;
+}
+
+/* Actions */
+.actions {
+  margin-top: 30px;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.action-btn {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 10px;
+  background: #00c6ff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.action-btn:hover {
+  background: #0072ff;
+  color: white;
+}

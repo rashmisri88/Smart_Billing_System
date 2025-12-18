@@ -1,0 +1,105 @@
+.page {
+  padding: 40px;
+  color: white;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+h1 {
+  margin-bottom: 30px;
+  font-size: 32px;
+  color: #38ef7d;
+}
+
+.settings-section {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 25px;
+  border-radius: 16px;
+  margin-bottom: 30px;
+  transition: transform 0.3s;
+}
+
+.settings-section:hover {
+  transform: translateY(-5px);
+}
+
+.settings-section h2 {
+  margin-bottom: 20px;
+  color: #38ef7d;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.form-group input,
+.form-group select {
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+  width: 250px; /* resized to moderate width */
+}
+
+.toggle-group input[type="checkbox"] {
+  margin-right: 10px;
+  width: auto;
+}
+
+/* Buttons */
+.save-btn {
+  padding: 12px 25px;
+  border: none;
+  background: #38ef7d;
+  color: black;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+}
+
+.save-btn:hover {
+  background: #11998e;
+  color: white;
+}
+
+.backup-btn {
+  padding: 10px 20px;
+  margin-right: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #00c6ff;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.backup-btn:hover {
+  background: #0072ff;
+  color: white;
+}
+
+@media screen and (max-width: 768px) {
+  .settings-section {
+    padding: 20px;
+  }
+
+  .form-group input,
+  .form-group select {
+    width: 100%;
+  }
+
+  .backup-btn {
+    margin-top: 10px;
+    width: 100%;
+  }
+}

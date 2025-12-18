@@ -1,0 +1,29 @@
+.sidebar {
+position: fixed;
+width: 220px;
+height: 100vh;
+background: #111827;
+padding: 20px;
+}
+
+
+.sidebar h2 {
+color: #38ef7d;
+margin-bottom: 30px;
+}
+
+
+.sidebar a {
+display: block;
+color: white;
+text-decoration: none;
+margin: 15px 0;
+padding: 10px;
+border-radius: 8px;
+}
+
+
+.sidebar a:hover {
+background: #38ef7d;
+color: black;
+}
